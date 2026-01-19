@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOLF Matching LP Select</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --text: #f8fafc;
+            --accent: #38bdf8;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .select-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            max-width: 1000px;
+            width: 100%;
+        }
+
+        .select-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            text-decoration: none;
+            color: var(--text);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .select-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            background: #27354d;
+        }
+
+        .icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .title {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .desc {
+            font-size: 0.9rem;
+            color: #94a3b8;
+            margin-bottom: 20px;
+        }
+
+        .badge {
+            font-size: 0.7rem;
+            padding: 4px 12px;
+            border-radius: 20px;
+            background: rgba(56, 189, 248, 0.1);
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        @media (max-width: 768px) {
+            .select-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>LP Design Select</h1>
+
+    <div class="select-grid">
+        <a href="Webサイト/luxury.html" class="select-card">
+            <div class="icon">🏆</div>
+            <div class="title">Luxury</div>
+            <div class="desc">伝統と品格。富裕層向けの重厚なデザイン。</div>
+            <div class="badge">Elegance</div>
+        </a>
+
+        <a href="Webサイト/pop.html" class="select-card">
+            <div class="icon">⛳️</div>
+            <div class="title">Pop</div>
+            <div class="desc">アクティブで明るい。親しみやすい現代的なデザイン。</div>
+            <div class="badge">Friendly</div>
+        </a>
+
+        <a href="Webサイト/ultimate.html" class="select-card">
+            <div class="icon">🤖</div>
+            <div class="title">Ultimate Tech</div>
+            <div class="desc">AIと先進性。テクノロジーを感じさせる未来派デザイン。</div>
+            <div class="badge">Innovative</div>
+        </a>
+    </div>
+
+    <p style="margin-top: 60px; color: #64748b; font-size: 0.8rem;">
+        Created for "Golf matching with Pro-like Beauties" Project.
+    </p>
+
+</body>
+
+</html>
